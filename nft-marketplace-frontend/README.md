@@ -24,6 +24,14 @@ A modern, user-friendly web interface for the DecentraArt NFT marketplace built 
 - MetaMask browser extension
 - Sepolia testnet ETH ([Get free test ETH](https://sepoliafaucet.com))
 
+📸 Screenshots
+<img width="2864" height="1554" alt="image" src="https://github.com/user-attachments/assets/e581cee4-16c3-42c6-9377-8518822182fb" />
+<img width="2864" height="1554" alt="image" src="https://github.com/user-attachments/assets/720a272a-ae84-4aff-b992-1bda0ba4cf8d" />
+<img width="2864" height="1554" alt="image" src="https://github.com/user-attachments/assets/d6d45530-43b9-4618-ab66-49c714478a05" />
+<img width="2864" height="1554" alt="image" src="https://github.com/user-attachments/assets/b1aaa47b-a982-4b52-b50d-e4538e839db2" />
+<img width="2864" height="1554" alt="image" src="https://github.com/user-attachments/assets/65a65d6b-4a17-402a-afba-4d6a58204706" />
+<img width="2864" height="1554" alt="image" src="https://github.com/user-attachments/assets/3714282a-28c0-4529-a287-0cc94dfeef98" />
+
 ## Installation
 ```bash
 # Clone the repository
